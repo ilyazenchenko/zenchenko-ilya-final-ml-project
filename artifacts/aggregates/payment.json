@@ -1,0 +1,26 @@
+[
+ {
+  "payment_type": 1,
+  "trips": 30096972,
+  "avg_tip": 4.35,
+  "avg_total": 29.66
+ },
+ {
+  "payment_type": 2,
+  "trips": 5222676,
+  "avg_tip": 0.0,
+  "avg_total": 24.91
+ },
+ {
+  "payment_type": 4,
+  "trips": 361512,
+  "avg_tip": 0.01,
+  "avg_total": 28.4
+ },
+ {
+  "payment_type": 3,
+  "trips": 143012,
+  "avg_tip": 0.01,
+  "avg_total": 27.84
+ }
+]

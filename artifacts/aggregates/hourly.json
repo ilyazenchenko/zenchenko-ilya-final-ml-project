@@ -1,0 +1,170 @@
+[
+ {
+  "pickup_hour": 0,
+  "trips": 2071466,
+  "avg_duration_min": 14.97,
+  "avg_distance_mi": 3.49,
+  "avg_fare": 19.01
+ },
+ {
+  "pickup_hour": 1,
+  "trips": 1861897,
+  "avg_duration_min": 15.22,
+  "avg_distance_mi": 3.66,
+  "avg_fare": 19.63
+ },
+ {
+  "pickup_hour": 2,
+  "trips": 1400425,
+  "avg_duration_min": 15.44,
+  "avg_distance_mi": 4.09,
+  "avg_fare": 20.91
+ },
+ {
+  "pickup_hour": 3,
+  "trips": 956848,
+  "avg_duration_min": 14.38,
+  "avg_distance_mi": 4.0,
+  "avg_fare": 20.25
+ },
+ {
+  "pickup_hour": 4,
+  "trips": 624279,
+  "avg_duration_min": 12.92,
+  "avg_distance_mi": 3.46,
+  "avg_fare": 18.02
+ },
+ {
+  "pickup_hour": 5,
+  "trips": 406489,
+  "avg_duration_min": 11.93,
+  "avg_distance_mi": 3.11,
+  "avg_fare": 16.54
+ },
+ {
+  "pickup_hour": 6,
+  "trips": 259832,
+  "avg_duration_min": 11.96,
+  "avg_distance_mi": 3.39,
+  "avg_fare": 17.52
+ },
+ {
+  "pickup_hour": 7,
+  "trips": 166164,
+  "avg_duration_min": 14.24,
+  "avg_distance_mi": 5.01,
+  "avg_fare": 23.73
+ },
+ {
+  "pickup_hour": 8,
+  "trips": 196035,
+  "avg_duration_min": 17.1,
+  "avg_distance_mi": 6.39,
+  "avg_fare": 28.36
+ },
+ {
+  "pickup_hour": 9,
+  "trips": 461536,
+  "avg_duration_min": 16.6,
+  "avg_distance_mi": 4.96,
+  "avg_fare": 23.05
+ },
+ {
+  "pickup_hour": 10,
+  "trips": 936603,
+  "avg_duration_min": 16.0,
+  "avg_distance_mi": 3.75,
+  "avg_fare": 19.47
+ },
+ {
+  "pickup_hour": 11,
+  "trips": 1316088,
+  "avg_duration_min": 16.14,
+  "avg_distance_mi": 3.22,
+  "avg_fare": 18.5
+ },
+ {
+  "pickup_hour": 12,
+  "trips": 1523042,
+  "avg_duration_min": 16.31,
+  "avg_distance_mi": 3.13,
+  "avg_fare": 18.58
+ },
+ {
+  "pickup_hour": 13,
+  "trips": 1678279,
+  "avg_duration_min": 16.8,
+  "avg_distance_mi": 3.16,
+  "avg_fare": 18.98
+ },
+ {
+  "pickup_hour": 14,
+  "trips": 1821534,
+  "avg_duration_min": 17.41,
+  "avg_distance_mi": 3.13,
+  "avg_fare": 19.24
+ },
+ {
+  "pickup_hour": 15,
+  "trips": 1975989,
+  "avg_duration_min": 17.8,
+  "avg_distance_mi": 3.22,
+  "avg_fare": 19.66
+ },
+ {
+  "pickup_hour": 16,
+  "trips": 2048553,
+  "avg_duration_min": 18.46,
+  "avg_distance_mi": 3.41,
+  "avg_fare": 20.38
+ },
+ {
+  "pickup_hour": 17,
+  "trips": 2199041,
+  "avg_duration_min": 19.59,
+  "avg_distance_mi": 3.57,
+  "avg_fare": 21.15
+ },
+ {
+  "pickup_hour": 18,
+  "trips": 2264721,
+  "avg_duration_min": 19.99,
+  "avg_distance_mi": 3.54,
+  "avg_fare": 21.13
+ },
+ {
+  "pickup_hour": 19,
+  "trips": 2295867,
+  "avg_duration_min": 19.96,
+  "avg_distance_mi": 3.56,
+  "avg_fare": 21.34
+ },
+ {
+  "pickup_hour": 20,
+  "trips": 2470116,
+  "avg_duration_min": 18.41,
+  "avg_distance_mi": 3.2,
+  "avg_fare": 19.66
+ },
+ {
+  "pickup_hour": 21,
+  "trips": 2570714,
+  "avg_duration_min": 16.46,
+  "avg_distance_mi": 3.02,
+  "avg_fare": 18.38
+ },
+ {
+  "pickup_hour": 22,
+  "trips": 2265199,
+  "avg_duration_min": 15.56,
+  "avg_distance_mi": 3.23,
+  "avg_fare": 18.54
+ },
+ {
+  "pickup_hour": 23,
+  "trips": 2053455,
+  "avg_duration_min": 15.14,
+  "avg_distance_mi": 3.44,
+  "avg_fare": 18.92
+ }
+]

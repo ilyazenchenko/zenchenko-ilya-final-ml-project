@@ -1,0 +1,119 @@
+{
+  "silver_path": "s3a://lake/trips_orc",
+  "split": {
+    "train_months": [
+      1,
+      9
+    ],
+    "val_months": [
+      10,
+      11
+    ],
+    "test_months": [
+      12
+    ]
+  },
+  "sampling": {
+    "train_fraction": 0.08,
+    "eval_fraction": 0.1,
+    "lr_train_fraction": 0.015,
+    "seed": 42
+  },
+  "gbt_params": {
+    "maxIter": 30,
+    "maxDepth": 5,
+    "stepSize": 0.15,
+    "minInstancesPerNode": 20
+  },
+  "linear_regression_params": {
+    "maxIter": 30,
+    "regParam": 0.1,
+    "elasticNetParam": 0.0
+  },
+  "libraries": "PySpark ML (pyspark.ml), Python 3.12, Spark 3.5.5",
+  "dataset_sizes": {
+    "train_rows": 2092030,
+    "test_rows": 320891,
+    "lr_train_rows": 392663
+  },
+  "linear_regression": {
+    "metrics": {
+      "rmse": 9.3147,
+      "mae": 5.939,
+      "r2": 0.6267
+    },
+    "train_time_sec": 10.63,
+    "inference_time_sec": 6.11
+  },
+  "gbt": {
+    "metrics": {
+      "rmse": 8.0877,
+      "mae": 4.9574,
+      "r2": 0.7186
+    },
+    "train_time_sec": 472.4,
+    "inference_time_sec": 6.08,
+    "save_time_sec": 7.2,
+    "model_path": "s3a://models/gbt_duration_regressor",
+    "n_features": 546
+  },
+  "feature_importance": {
+    "trip_distance": 0.64442,
+    "pickup_hour": 0.13715,
+    "DOLocationID": 0.05759,
+    "PU_Borough": 0.03388,
+    "PULocationID": 0.03201,
+    "RatecodeID": 0.03132,
+    "pickup_dow": 0.02598,
+    "DO_Borough": 0.01908,
+    "is_weekend_num": 0.01747,
+    "VendorID": 0.0011,
+    "passenger_count": 0.0
+  },
+  "improvement_vs_baseline": {
+    "rmse_reduction_pct": 13.17,
+    "mae_reduction_pct": 16.53
+  },
+  "inference_examples": [
+    {
+      "duration_min": 9.4,
+      "prediction": 15.49,
+      "trip_distance": 1.54,
+      "pickup_hour": 19,
+      "PU_Borough": "Manhattan",
+      "DO_Borough": "Manhattan"
+    },
+    {
+      "duration_min": 9.38,
+      "prediction": 5.93,
+      "trip_distance": 0.2,
+      "pickup_hour": 18,
+      "PU_Borough": "Manhattan",
+      "DO_Borough": "Manhattan"
+    },
+    {
+      "duration_min": 29.5,
+      "prediction": 30.44,
+      "trip_distance": 4.0,
+      "pickup_hour": 18,
+      "PU_Borough": "Manhattan",
+      "DO_Borough": "Manhattan"
+    },
+    {
+      "duration_min": 31.5,
+      "prediction": 23.05,
+      "trip_distance": 4.84,
+      "pickup_hour": 19,
+      "PU_Borough": "Manhattan",
+      "DO_Borough": "Manhattan"
+    },
+    {
+      "duration_min": 12.28,
+      "prediction": 11.49,
+      "trip_distance": 1.43,
+      "pickup_hour": 18,
+      "PU_Borough": "Manhattan",
+      "DO_Borough": "Manhattan"
+    }
+  ]
+}

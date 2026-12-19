@@ -1,0 +1,19 @@
+# Локальное S3-совместимое объектное хранилище MinIO (аналог Yandex Object Storage).
+# Запуск: docker compose up -d
+# Бакеты raw/lake/models/reports создаются автоматически скриптами (storage.ensure_buckets).
+services:
+  minio:
+    image: bitnamilegacy/minio:latest
+    container_name: nyc-taxi-minio
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      MINIO_DEFAULT_BUCKETS: raw,lake,models,reports
+    ports:
+      - "9000:9000"   # S3 API
+      - "9001:9001"   # Web-консоль
+    volumes:
+      - minio_data:/data
+
+volumes:
+  minio_data:

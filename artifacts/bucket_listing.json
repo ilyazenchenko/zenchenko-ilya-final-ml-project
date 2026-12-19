@@ -1,0 +1,75 @@
+{
+  "raw": {
+    "objects": 13,
+    "size_mb": 693.01,
+    "sample_keys": [
+      "lookup/taxi_zone_lookup.csv",
+      "trips/yellow_tripdata_2024-01.parquet",
+      "trips/yellow_tripdata_2024-02.parquet",
+      "trips/yellow_tripdata_2024-03.parquet",
+      "trips/yellow_tripdata_2024-04.parquet",
+      "trips/yellow_tripdata_2024-05.parquet",
+      "trips/yellow_tripdata_2024-06.parquet",
+      "trips/yellow_tripdata_2024-07.parquet",
+      "trips/yellow_tripdata_2024-08.parquet",
+      "trips/yellow_tripdata_2024-09.parquet",
+      "trips/yellow_tripdata_2024-10.parquet",
+      "trips/yellow_tripdata_2024-11.parquet",
+      "trips/yellow_tripdata_2024-12.parquet"
+    ]
+  },
+  "lake": {
+    "objects": 13,
+    "size_mb": 568.86,
+    "sample_keys": [
+      "trips_orc/_SUCCESS",
+      "trips_orc/pu_year=2024/pu_month=1/part-00001-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=10/part-00004-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=11/part-00002-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=12/part-00004-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=2/part-00006-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=3/part-00005-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=4/part-00000-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=5/part-00004-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=6/part-00003-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=7/part-00005-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=8/part-00000-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc",
+      "trips_orc/pu_year=2024/pu_month=9/part-00004-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc"
+    ]
+  },
+  "models": {
+    "objects": 38,
+    "size_mb": 0.11,
+    "sample_keys": [
+      "gbt_duration_regressor/metadata/_SUCCESS",
+      "gbt_duration_regressor/metadata/part-00000",
+      "gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/data/_SUCCESS",
+      "gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/data/part-00000-01711adb-9c69-4501-91d3-5bafeae28840-c000.snappy.parquet",
+      "gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/metadata/_SUCCESS",
+      "gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/metadata/part-00000",
+      "gbt_duration_regressor/stages/1_StringIndexer_b7ba7f297fa8/data/_SUCCESS",
+      "gbt_duration_regressor/stages/1_StringIndexer_b7ba7f297fa8/data/part-00000-5283e1af-00a4-40bc-a010-15d59f3e2b9a-c000.snappy.parquet",
+      "gbt_duration_regressor/stages/1_StringIndexer_b7ba7f297fa8/metadata/_SUCCESS",
+      "gbt_duration_regressor/stages/1_StringIndexer_b7ba7f297fa8/metadata/part-00000",
+      "gbt_duration_regressor/stages/2_StringIndexer_4306f66ca5dd/data/_SUCCESS",
+      "gbt_duration_regressor/stages/2_StringIndexer_4306f66ca5dd/data/part-00000-d104eab1-e3ff-478d-9642-9c19484e90b6-c000.snappy.parquet",
+      "gbt_duration_regressor/stages/2_StringIndexer_4306f66ca5dd/metadata/_SUCCESS",
+      "gbt_duration_regressor/stages/2_StringIndexer_4306f66ca5dd/metadata/part-00000",
+      "gbt_duration_regressor/stages/3_StringIndexer_d0b1d95faa69/data/_SUCCESS",
+      "gbt_duration_regressor/stages/3_StringIndexer_d0b1d95faa69/data/part-00000-2ee16ba7-d261-4876-96f2-83eab0d8b161-c000.snappy.parquet",
+      "gbt_duration_regressor/stages/3_StringIndexer_d0b1d95faa69/metadata/_SUCCESS",
+      "gbt_duration_regressor/stages/3_StringIndexer_d0b1d95faa69/metadata/part-00000",
+      "gbt_duration_regressor/stages/4_StringIndexer_86db82f653dd/data/_SUCCESS",
+      "gbt_duration_regressor/stages/4_StringIndexer_86db82f653dd/data/part-00000-561df21a-f501-4eea-9198-938ddf601c90-c000.snappy.parquet"
+    ]
+  },
+  "reports": {
+    "objects": 3,
+    "size_mb": 0.02,
+    "sample_keys": [
+      "aggregates/aggregates.json",
+      "metrics/metrics_etl.json",
+      "metrics/metrics_train.json"
+    ]
+  }
+}

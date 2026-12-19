@@ -1,0 +1,1093 @@
+{
+  "monthly": [
+    {
+      "pu_month": 1,
+      "trips": 2728298,
+      "avg_duration_min": 14.97,
+      "avg_distance_mi": 3.29,
+      "avg_fare": 18.38,
+      "avg_total": 27.34,
+      "total_revenue_mln": 74.6
+    },
+    {
+      "pu_month": 2,
+      "trips": 2735937,
+      "avg_duration_min": 15.34,
+      "avg_distance_mi": 3.22,
+      "avg_fare": 18.31,
+      "avg_total": 27.31,
+      "total_revenue_mln": 74.72
+    },
+    {
+      "pu_month": 3,
+      "trips": 3070421,
+      "avg_duration_min": 16.11,
+      "avg_distance_mi": 3.38,
+      "avg_fare": 19.07,
+      "avg_total": 28.24,
+      "total_revenue_mln": 86.72
+    },
+    {
+      "pu_month": 4,
+      "trips": 3005000,
+      "avg_duration_min": 16.47,
+      "avg_distance_mi": 3.42,
+      "avg_fare": 19.4,
+      "avg_total": 28.67,
+      "total_revenue_mln": 86.14
+    },
+    {
+      "pu_month": 5,
+      "trips": 3213471,
+      "avg_duration_min": 17.5,
+      "avg_distance_mi": 3.45,
+      "avg_fare": 19.92,
+      "avg_total": 29.28,
+      "total_revenue_mln": 94.08
+    },
+    {
+      "pu_month": 6,
+      "trips": 3034342,
+      "avg_duration_min": 17.04,
+      "avg_distance_mi": 3.45,
+      "avg_fare": 19.72,
+      "avg_total": 28.98,
+      "total_revenue_mln": 87.95
+    },
+    {
+      "pu_month": 7,
+      "trips": 2691342,
+      "avg_duration_min": 16.75,
+      "avg_distance_mi": 3.64,
+      "avg_fare": 20.16,
+      "avg_total": 29.39,
+      "total_revenue_mln": 79.09
+    },
+    {
+      "pu_month": 8,
+      "trips": 2617295,
+      "avg_duration_min": 16.84,
+      "avg_distance_mi": 3.71,
+      "avg_fare": 20.33,
+      "avg_total": 29.56,
+      "total_revenue_mln": 77.36
+    },
+    {
+      "pu_month": 9,
+      "trips": 3037503,
+      "avg_duration_min": 18.26,
+      "avg_distance_mi": 3.57,
+      "avg_fare": 20.66,
+      "avg_total": 30.12,
+      "total_revenue_mln": 91.48
+    },
+    {
+      "pu_month": 10,
+      "trips": 3316653,
+      "avg_duration_min": 17.84,
+      "avg_distance_mi": 3.51,
+      "avg_fare": 20.36,
+      "avg_total": 29.83,
+      "total_revenue_mln": 98.93
+    },
+    {
+      "pu_month": 11,
+      "trips": 3159278,
+      "avg_duration_min": 17.25,
+      "avg_distance_mi": 3.33,
+      "avg_fare": 19.69,
+      "avg_total": 28.87,
+      "total_revenue_mln": 91.22
+    },
+    {
+      "pu_month": 12,
+      "trips": 3214632,
+      "avg_duration_min": 18.17,
+      "avg_distance_mi": 3.33,
+      "avg_fare": 20.15,
+      "avg_total": 29.47,
+      "total_revenue_mln": 94.73
+    }
+  ],
+  "hourly": [
+    {
+      "pickup_hour": 0,
+      "trips": 2071466,
+      "avg_duration_min": 14.97,
+      "avg_distance_mi": 3.49,
+      "avg_fare": 19.01
+    },
+    {
+      "pickup_hour": 1,
+      "trips": 1861897,
+      "avg_duration_min": 15.22,
+      "avg_distance_mi": 3.66,
+      "avg_fare": 19.63
+    },
+    {
+      "pickup_hour": 2,
+      "trips": 1400425,
+      "avg_duration_min": 15.44,
+      "avg_distance_mi": 4.09,
+      "avg_fare": 20.91
+    },
+    {
+      "pickup_hour": 3,
+      "trips": 956848,
+      "avg_duration_min": 14.38,
+      "avg_distance_mi": 4.0,
+      "avg_fare": 20.25
+    },
+    {
+      "pickup_hour": 4,
+      "trips": 624279,
+      "avg_duration_min": 12.92,
+      "avg_distance_mi": 3.46,
+      "avg_fare": 18.02
+    },
+    {
+      "pickup_hour": 5,
+      "trips": 406489,
+      "avg_duration_min": 11.93,
+      "avg_distance_mi": 3.11,
+      "avg_fare": 16.54
+    },
+    {
+      "pickup_hour": 6,
+      "trips": 259832,
+      "avg_duration_min": 11.96,
+      "avg_distance_mi": 3.39,
+      "avg_fare": 17.52
+    },
+    {
+      "pickup_hour": 7,
+      "trips": 166164,
+      "avg_duration_min": 14.24,
+      "avg_distance_mi": 5.01,
+      "avg_fare": 23.73
+    },
+    {
+      "pickup_hour": 8,
+      "trips": 196035,
+      "avg_duration_min": 17.1,
+      "avg_distance_mi": 6.39,
+      "avg_fare": 28.36
+    },
+    {
+      "pickup_hour": 9,
+      "trips": 461536,
+      "avg_duration_min": 16.6,
+      "avg_distance_mi": 4.96,
+      "avg_fare": 23.05
+    },
+    {
+      "pickup_hour": 10,
+      "trips": 936603,
+      "avg_duration_min": 16.0,
+      "avg_distance_mi": 3.75,
+      "avg_fare": 19.47
+    },
+    {
+      "pickup_hour": 11,
+      "trips": 1316088,
+      "avg_duration_min": 16.14,
+      "avg_distance_mi": 3.22,
+      "avg_fare": 18.5
+    },
+    {
+      "pickup_hour": 12,
+      "trips": 1523042,
+      "avg_duration_min": 16.31,
+      "avg_distance_mi": 3.13,
+      "avg_fare": 18.58
+    },
+    {
+      "pickup_hour": 13,
+      "trips": 1678279,
+      "avg_duration_min": 16.8,
+      "avg_distance_mi": 3.16,
+      "avg_fare": 18.98
+    },
+    {
+      "pickup_hour": 14,
+      "trips": 1821534,
+      "avg_duration_min": 17.41,
+      "avg_distance_mi": 3.13,
+      "avg_fare": 19.24
+    },
+    {
+      "pickup_hour": 15,
+      "trips": 1975989,
+      "avg_duration_min": 17.8,
+      "avg_distance_mi": 3.22,
+      "avg_fare": 19.66
+    },
+    {
+      "pickup_hour": 16,
+      "trips": 2048553,
+      "avg_duration_min": 18.46,
+      "avg_distance_mi": 3.41,
+      "avg_fare": 20.38
+    },
+    {
+      "pickup_hour": 17,
+      "trips": 2199041,
+      "avg_duration_min": 19.59,
+      "avg_distance_mi": 3.57,
+      "avg_fare": 21.15
+    },
+    {
+      "pickup_hour": 18,
+      "trips": 2264721,
+      "avg_duration_min": 19.99,
+      "avg_distance_mi": 3.54,
+      "avg_fare": 21.13
+    },
+    {
+      "pickup_hour": 19,
+      "trips": 2295867,
+      "avg_duration_min": 19.96,
+      "avg_distance_mi": 3.56,
+      "avg_fare": 21.34
+    },
+    {
+      "pickup_hour": 20,
+      "trips": 2470116,
+      "avg_duration_min": 18.41,
+      "avg_distance_mi": 3.2,
+      "avg_fare": 19.66
+    },
+    {
+      "pickup_hour": 21,
+      "trips": 2570714,
+      "avg_duration_min": 16.46,
+      "avg_distance_mi": 3.02,
+      "avg_fare": 18.38
+    },
+    {
+      "pickup_hour": 22,
+      "trips": 2265199,
+      "avg_duration_min": 15.56,
+      "avg_distance_mi": 3.23,
+      "avg_fare": 18.54
+    },
+    {
+      "pickup_hour": 23,
+      "trips": 2053455,
+      "avg_duration_min": 15.14,
+      "avg_distance_mi": 3.44,
+      "avg_fare": 18.92
+    }
+  ],
+  "daily": [
+    {
+      "pickup_dow": 1,
+      "is_weekend": true,
+      "trips": 4822719,
+      "avg_duration_min": 15.9,
+      "avg_fare": 19.93
+    },
+    {
+      "pickup_dow": 2,
+      "is_weekend": false,
+      "trips": 4491548,
+      "avg_duration_min": 17.12,
+      "avg_fare": 20.81
+    },
+    {
+      "pickup_dow": 3,
+      "is_weekend": false,
+      "trips": 5042595,
+      "avg_duration_min": 17.36,
+      "avg_fare": 19.77
+    },
+    {
+      "pickup_dow": 4,
+      "is_weekend": false,
+      "trips": 5329636,
+      "avg_duration_min": 17.45,
+      "avg_fare": 19.51
+    },
+    {
+      "pickup_dow": 5,
+      "is_weekend": false,
+      "trips": 5522301,
+      "avg_duration_min": 17.88,
+      "avg_fare": 19.84
+    },
+    {
+      "pickup_dow": 6,
+      "is_weekend": false,
+      "trips": 5342462,
+      "avg_duration_min": 17.03,
+      "avg_fare": 19.58
+    },
+    {
+      "pickup_dow": 7,
+      "is_weekend": true,
+      "trips": 5272911,
+      "avg_duration_min": 15.66,
+      "avg_fare": 18.63
+    }
+  ],
+  "zones": [
+    {
+      "PULocationID": 132,
+      "PU_Borough": "Queens",
+      "PU_Zone": "JFK Airport",
+      "trips": 1841184,
+      "avg_duration_min": 44.08,
+      "avg_fare": 64.45
+    },
+    {
+      "PULocationID": 237,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Upper East Side South",
+      "trips": 1781843,
+      "avg_duration_min": 12.04,
+      "avg_fare": 13.24
+    },
+    {
+      "PULocationID": 161,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Midtown Center",
+      "trips": 1750148,
+      "avg_duration_min": 15.56,
+      "avg_fare": 16.63
+    },
+    {
+      "PULocationID": 236,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Upper East Side North",
+      "trips": 1571778,
+      "avg_duration_min": 12.02,
+      "avg_fare": 13.37
+    },
+    {
+      "PULocationID": 162,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Midtown East",
+      "trips": 1319089,
+      "avg_duration_min": 14.94,
+      "avg_fare": 16.12
+    },
+    {
+      "PULocationID": 186,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Penn Station/Madison Sq West",
+      "trips": 1279984,
+      "avg_duration_min": 17.16,
+      "avg_fare": 17.37
+    },
+    {
+      "PULocationID": 230,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Times Sq/Theatre District",
+      "trips": 1257427,
+      "avg_duration_min": 17.37,
+      "avg_fare": 19.72
+    },
+    {
+      "PULocationID": 138,
+      "PU_Borough": "Queens",
+      "PU_Zone": "LaGuardia Airport",
+      "trips": 1248793,
+      "avg_duration_min": 31.67,
+      "avg_fare": 44.15
+    },
+    {
+      "PULocationID": 142,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Lincoln Square East",
+      "trips": 1193437,
+      "avg_duration_min": 12.92,
+      "avg_fare": 14.32
+    },
+    {
+      "PULocationID": 163,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Midtown North",
+      "trips": 1070514,
+      "avg_duration_min": 15.33,
+      "avg_fare": 16.7
+    },
+    {
+      "PULocationID": 170,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Murray Hill",
+      "trips": 1054024,
+      "avg_duration_min": 14.72,
+      "avg_fare": 16.03
+    },
+    {
+      "PULocationID": 239,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Upper West Side South",
+      "trips": 1003772,
+      "avg_duration_min": 12.34,
+      "avg_fare": 14.01
+    },
+    {
+      "PULocationID": 68,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "East Chelsea",
+      "trips": 988396,
+      "avg_duration_min": 17.06,
+      "avg_fare": 17.63
+    },
+    {
+      "PULocationID": 234,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Union Sq",
+      "trips": 978470,
+      "avg_duration_min": 14.06,
+      "avg_fare": 14.72
+    },
+    {
+      "PULocationID": 48,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Clinton East",
+      "trips": 923473,
+      "avg_duration_min": 14.0,
+      "avg_fare": 15.96
+    },
+    {
+      "PULocationID": 141,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Lenox Hill West",
+      "trips": 835372,
+      "avg_duration_min": 11.85,
+      "avg_fare": 13.24
+    },
+    {
+      "PULocationID": 164,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Midtown South",
+      "trips": 825276,
+      "avg_duration_min": 14.91,
+      "avg_fare": 16.42
+    },
+    {
+      "PULocationID": 249,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "West Village",
+      "trips": 809986,
+      "avg_duration_min": 13.97,
+      "avg_fare": 15.01
+    },
+    {
+      "PULocationID": 79,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "East Village",
+      "trips": 780228,
+      "avg_duration_min": 13.39,
+      "avg_fare": 15.04
+    },
+    {
+      "PULocationID": 107,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Gramercy",
+      "trips": 716432,
+      "avg_duration_min": 13.3,
+      "avg_fare": 14.58
+    },
+    {
+      "PULocationID": 140,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Lenox Hill East",
+      "trips": 711604,
+      "avg_duration_min": 13.69,
+      "avg_fare": 15.2
+    },
+    {
+      "PULocationID": 238,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Upper West Side North",
+      "trips": 686407,
+      "avg_duration_min": 12.1,
+      "avg_fare": 13.96
+    },
+    {
+      "PULocationID": 263,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Yorkville West",
+      "trips": 663346,
+      "avg_duration_min": 11.22,
+      "avg_fare": 13.33
+    },
+    {
+      "PULocationID": 229,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "Sutton Place/Turtle Bay North",
+      "trips": 647525,
+      "avg_duration_min": 13.36,
+      "avg_fare": 14.46
+    },
+    {
+      "PULocationID": 246,
+      "PU_Borough": "Manhattan",
+      "PU_Zone": "West Chelsea/Hudson Yards",
+      "trips": 619409,
+      "avg_duration_min": 15.8,
+      "avg_fare": 16.57
+    }
+  ],
+  "duration_hist": [
+    {
+      "bucket": 1,
+      "trips": 229604
+    },
+    {
+      "bucket": 2,
+      "trips": 667341
+    },
+    {
+      "bucket": 3,
+      "trips": 1161867
+    },
+    {
+      "bucket": 4,
+      "trips": 1563600
+    },
+    {
+      "bucket": 5,
+      "trips": 1804768
+    },
+    {
+      "bucket": 6,
+      "trips": 1923602
+    },
+    {
+      "bucket": 7,
+      "trips": 1963998
+    },
+    {
+      "bucket": 8,
+      "trips": 1939149
+    },
+    {
+      "bucket": 9,
+      "trips": 1873034
+    },
+    {
+      "bucket": 10,
+      "trips": 1779768
+    },
+    {
+      "bucket": 11,
+      "trips": 1669629
+    },
+    {
+      "bucket": 12,
+      "trips": 1556469
+    },
+    {
+      "bucket": 13,
+      "trips": 1437704
+    },
+    {
+      "bucket": 14,
+      "trips": 1326705
+    },
+    {
+      "bucket": 15,
+      "trips": 1218888
+    },
+    {
+      "bucket": 16,
+      "trips": 1114830
+    },
+    {
+      "bucket": 17,
+      "trips": 1017366
+    },
+    {
+      "bucket": 18,
+      "trips": 927431
+    },
+    {
+      "bucket": 19,
+      "trips": 844432
+    },
+    {
+      "bucket": 20,
+      "trips": 770268
+    },
+    {
+      "bucket": 21,
+      "trips": 701612
+    },
+    {
+      "bucket": 22,
+      "trips": 639057
+    },
+    {
+      "bucket": 23,
+      "trips": 580963
+    },
+    {
+      "bucket": 24,
+      "trips": 529014
+    },
+    {
+      "bucket": 25,
+      "trips": 479653
+    },
+    {
+      "bucket": 26,
+      "trips": 437551
+    },
+    {
+      "bucket": 27,
+      "trips": 396994
+    },
+    {
+      "bucket": 28,
+      "trips": 363611
+    },
+    {
+      "bucket": 29,
+      "trips": 331537
+    },
+    {
+      "bucket": 30,
+      "trips": 303173
+    },
+    {
+      "bucket": 31,
+      "trips": 277948
+    },
+    {
+      "bucket": 32,
+      "trips": 254676
+    },
+    {
+      "bucket": 33,
+      "trips": 235311
+    },
+    {
+      "bucket": 34,
+      "trips": 217286
+    },
+    {
+      "bucket": 35,
+      "trips": 199609
+    },
+    {
+      "bucket": 36,
+      "trips": 185743
+    },
+    {
+      "bucket": 37,
+      "trips": 172053
+    },
+    {
+      "bucket": 38,
+      "trips": 160531
+    },
+    {
+      "bucket": 39,
+      "trips": 148600
+    },
+    {
+      "bucket": 40,
+      "trips": 138497
+    },
+    {
+      "bucket": 41,
+      "trips": 129867
+    },
+    {
+      "bucket": 42,
+      "trips": 121867
+    },
+    {
+      "bucket": 43,
+      "trips": 114107
+    },
+    {
+      "bucket": 44,
+      "trips": 107027
+    },
+    {
+      "bucket": 45,
+      "trips": 101656
+    },
+    {
+      "bucket": 46,
+      "trips": 95480
+    },
+    {
+      "bucket": 47,
+      "trips": 89971
+    },
+    {
+      "bucket": 48,
+      "trips": 85571
+    },
+    {
+      "bucket": 49,
+      "trips": 80742
+    },
+    {
+      "bucket": 50,
+      "trips": 76801
+    },
+    {
+      "bucket": 51,
+      "trips": 72780
+    },
+    {
+      "bucket": 52,
+      "trips": 68962
+    },
+    {
+      "bucket": 53,
+      "trips": 65114
+    },
+    {
+      "bucket": 54,
+      "trips": 61859
+    },
+    {
+      "bucket": 55,
+      "trips": 58509
+    },
+    {
+      "bucket": 56,
+      "trips": 56010
+    },
+    {
+      "bucket": 57,
+      "trips": 53010
+    },
+    {
+      "bucket": 58,
+      "trips": 49916
+    },
+    {
+      "bucket": 59,
+      "trips": 47488
+    },
+    {
+      "bucket": 60,
+      "trips": 44772
+    },
+    {
+      "bucket": 61,
+      "trips": 42406
+    },
+    {
+      "bucket": 62,
+      "trips": 39831
+    },
+    {
+      "bucket": 63,
+      "trips": 37668
+    },
+    {
+      "bucket": 64,
+      "trips": 36191
+    },
+    {
+      "bucket": 65,
+      "trips": 33543
+    },
+    {
+      "bucket": 66,
+      "trips": 32065
+    },
+    {
+      "bucket": 67,
+      "trips": 30571
+    },
+    {
+      "bucket": 68,
+      "trips": 28334
+    },
+    {
+      "bucket": 69,
+      "trips": 26602
+    },
+    {
+      "bucket": 70,
+      "trips": 25328
+    },
+    {
+      "bucket": 71,
+      "trips": 23548
+    },
+    {
+      "bucket": 72,
+      "trips": 22025
+    },
+    {
+      "bucket": 73,
+      "trips": 20863
+    },
+    {
+      "bucket": 74,
+      "trips": 19561
+    },
+    {
+      "bucket": 75,
+      "trips": 18670
+    },
+    {
+      "bucket": 76,
+      "trips": 17458
+    },
+    {
+      "bucket": 77,
+      "trips": 16247
+    },
+    {
+      "bucket": 78,
+      "trips": 15069
+    },
+    {
+      "bucket": 79,
+      "trips": 14187
+    },
+    {
+      "bucket": 80,
+      "trips": 13284
+    },
+    {
+      "bucket": 81,
+      "trips": 12423
+    },
+    {
+      "bucket": 82,
+      "trips": 11428
+    },
+    {
+      "bucket": 83,
+      "trips": 10951
+    },
+    {
+      "bucket": 84,
+      "trips": 9935
+    },
+    {
+      "bucket": 85,
+      "trips": 9355
+    },
+    {
+      "bucket": 86,
+      "trips": 8799
+    },
+    {
+      "bucket": 87,
+      "trips": 8201
+    },
+    {
+      "bucket": 88,
+      "trips": 7569
+    },
+    {
+      "bucket": 89,
+      "trips": 7138
+    },
+    {
+      "bucket": 90,
+      "trips": 6611
+    },
+    {
+      "bucket": 91,
+      "trips": 6055
+    },
+    {
+      "bucket": 92,
+      "trips": 5834
+    },
+    {
+      "bucket": 93,
+      "trips": 5303
+    },
+    {
+      "bucket": 94,
+      "trips": 4841
+    },
+    {
+      "bucket": 95,
+      "trips": 4651
+    },
+    {
+      "bucket": 96,
+      "trips": 4148
+    },
+    {
+      "bucket": 97,
+      "trips": 3936
+    },
+    {
+      "bucket": 98,
+      "trips": 3662
+    },
+    {
+      "bucket": 99,
+      "trips": 3430
+    },
+    {
+      "bucket": 100,
+      "trips": 3102
+    },
+    {
+      "bucket": 101,
+      "trips": 2948
+    },
+    {
+      "bucket": 102,
+      "trips": 2797
+    },
+    {
+      "bucket": 103,
+      "trips": 2493
+    },
+    {
+      "bucket": 104,
+      "trips": 2356
+    },
+    {
+      "bucket": 105,
+      "trips": 2223
+    },
+    {
+      "bucket": 106,
+      "trips": 2024
+    },
+    {
+      "bucket": 107,
+      "trips": 1995
+    },
+    {
+      "bucket": 108,
+      "trips": 1774
+    },
+    {
+      "bucket": 109,
+      "trips": 1751
+    },
+    {
+      "bucket": 110,
+      "trips": 1533
+    },
+    {
+      "bucket": 111,
+      "trips": 1496
+    },
+    {
+      "bucket": 112,
+      "trips": 1425
+    },
+    {
+      "bucket": 113,
+      "trips": 1289
+    },
+    {
+      "bucket": 114,
+      "trips": 1241
+    },
+    {
+      "bucket": 115,
+      "trips": 1163
+    },
+    {
+      "bucket": 116,
+      "trips": 1150
+    },
+    {
+      "bucket": 117,
+      "trips": 989
+    },
+    {
+      "bucket": 118,
+      "trips": 920
+    },
+    {
+      "bucket": 119,
+      "trips": 883
+    },
+    {
+      "bucket": 120,
+      "trips": 847
+    }
+  ],
+  "boroughs": [
+    {
+      "PU_Borough": "Manhattan",
+      "trips": 31879929,
+      "avg_duration_min": 14.37,
+      "avg_fare": 15.76
+    },
+    {
+      "PU_Borough": "Queens",
+      "trips": 3462120,
+      "avg_duration_min": 38.25,
+      "avg_fare": 54.72
+    },
+    {
+      "PU_Borough": "Brooklyn",
+      "trips": 298525,
+      "avg_duration_min": 35.38,
+      "avg_fare": 28.55
+    },
+    {
+      "PU_Borough": "Unknown",
+      "trips": 110006,
+      "avg_duration_min": 17.33,
+      "avg_fare": 20.95
+    },
+    {
+      "PU_Borough": "Bronx",
+      "trips": 67627,
+      "avg_duration_min": 47.43,
+      "avg_fare": 35.9
+    },
+    {
+      "PU_Borough": "N/A",
+      "trips": 5047,
+      "avg_duration_min": 22.69,
+      "avg_fare": 73.85
+    },
+    {
+      "PU_Borough": "Staten Island",
+      "trips": 608,
+      "avg_duration_min": 23.36,
+      "avg_fare": 24.86
+    },
+    {
+      "PU_Borough": "EWR",
+      "trips": 310,
+      "avg_duration_min": 26.62,
+      "avg_fare": 80.99
+    }
+  ],
+  "payment": [
+    {
+      "payment_type": 1,
+      "trips": 30096972,
+      "avg_tip": 4.35,
+      "avg_total": 29.66
+    },
+    {
+      "payment_type": 2,
+      "trips": 5222676,
+      "avg_tip": 0.0,
+      "avg_total": 24.91
+    },
+    {
+      "payment_type": 4,
+      "trips": 361512,
+      "avg_tip": 0.01,
+      "avg_total": 28.4
+    },
+    {
+      "payment_type": 3,
+      "trips": 143012,
+      "avg_tip": 0.01,
+      "avg_total": 27.84
+    }
+  ]
+}

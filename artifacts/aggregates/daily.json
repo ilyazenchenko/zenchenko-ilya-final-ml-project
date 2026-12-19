@@ -1,0 +1,51 @@
+[
+ {
+  "pickup_dow": 1,
+  "is_weekend": true,
+  "trips": 4822719,
+  "avg_duration_min": 15.9,
+  "avg_fare": 19.93
+ },
+ {
+  "pickup_dow": 2,
+  "is_weekend": false,
+  "trips": 4491548,
+  "avg_duration_min": 17.12,
+  "avg_fare": 20.81
+ },
+ {
+  "pickup_dow": 3,
+  "is_weekend": false,
+  "trips": 5042595,
+  "avg_duration_min": 17.36,
+  "avg_fare": 19.77
+ },
+ {
+  "pickup_dow": 4,
+  "is_weekend": false,
+  "trips": 5329636,
+  "avg_duration_min": 17.45,
+  "avg_fare": 19.51
+ },
+ {
+  "pickup_dow": 5,
+  "is_weekend": false,
+  "trips": 5522301,
+  "avg_duration_min": 17.88,
+  "avg_fare": 19.84
+ },
+ {
+  "pickup_dow": 6,
+  "is_weekend": false,
+  "trips": 5342462,
+  "avg_duration_min": 17.03,
+  "avg_fare": 19.58
+ },
+ {
+  "pickup_dow": 7,
+  "is_weekend": true,
+  "trips": 5272911,
+  "avg_duration_min": 15.66,
+  "avg_fare": 18.63
+ }
+]

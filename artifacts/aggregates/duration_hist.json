@@ -1,0 +1,482 @@
+[
+ {
+  "bucket": 1,
+  "trips": 229604
+ },
+ {
+  "bucket": 2,
+  "trips": 667341
+ },
+ {
+  "bucket": 3,
+  "trips": 1161867
+ },
+ {
+  "bucket": 4,
+  "trips": 1563600
+ },
+ {
+  "bucket": 5,
+  "trips": 1804768
+ },
+ {
+  "bucket": 6,
+  "trips": 1923602
+ },
+ {
+  "bucket": 7,
+  "trips": 1963998
+ },
+ {
+  "bucket": 8,
+  "trips": 1939149
+ },
+ {
+  "bucket": 9,
+  "trips": 1873034
+ },
+ {
+  "bucket": 10,
+  "trips": 1779768
+ },
+ {
+  "bucket": 11,
+  "trips": 1669629
+ },
+ {
+  "bucket": 12,
+  "trips": 1556469
+ },
+ {
+  "bucket": 13,
+  "trips": 1437704
+ },
+ {
+  "bucket": 14,
+  "trips": 1326705
+ },
+ {
+  "bucket": 15,
+  "trips": 1218888
+ },
+ {
+  "bucket": 16,
+  "trips": 1114830
+ },
+ {
+  "bucket": 17,
+  "trips": 1017366
+ },
+ {
+  "bucket": 18,
+  "trips": 927431
+ },
+ {
+  "bucket": 19,
+  "trips": 844432
+ },
+ {
+  "bucket": 20,
+  "trips": 770268
+ },
+ {
+  "bucket": 21,
+  "trips": 701612
+ },
+ {
+  "bucket": 22,
+  "trips": 639057
+ },
+ {
+  "bucket": 23,
+  "trips": 580963
+ },
+ {
+  "bucket": 24,
+  "trips": 529014
+ },
+ {
+  "bucket": 25,
+  "trips": 479653
+ },
+ {
+  "bucket": 26,
+  "trips": 437551
+ },
+ {
+  "bucket": 27,
+  "trips": 396994
+ },
+ {
+  "bucket": 28,
+  "trips": 363611
+ },
+ {
+  "bucket": 29,
+  "trips": 331537
+ },
+ {
+  "bucket": 30,
+  "trips": 303173
+ },
+ {
+  "bucket": 31,
+  "trips": 277948
+ },
+ {
+  "bucket": 32,
+  "trips": 254676
+ },
+ {
+  "bucket": 33,
+  "trips": 235311
+ },
+ {
+  "bucket": 34,
+  "trips": 217286
+ },
+ {
+  "bucket": 35,
+  "trips": 199609
+ },
+ {
+  "bucket": 36,
+  "trips": 185743
+ },
+ {
+  "bucket": 37,
+  "trips": 172053
+ },
+ {
+  "bucket": 38,
+  "trips": 160531
+ },
+ {
+  "bucket": 39,
+  "trips": 148600
+ },
+ {
+  "bucket": 40,
+  "trips": 138497
+ },
+ {
+  "bucket": 41,
+  "trips": 129867
+ },
+ {
+  "bucket": 42,
+  "trips": 121867
+ },
+ {
+  "bucket": 43,
+  "trips": 114107
+ },
+ {
+  "bucket": 44,
+  "trips": 107027
+ },
+ {
+  "bucket": 45,
+  "trips": 101656
+ },
+ {
+  "bucket": 46,
+  "trips": 95480
+ },
+ {
+  "bucket": 47,
+  "trips": 89971
+ },
+ {
+  "bucket": 48,
+  "trips": 85571
+ },
+ {
+  "bucket": 49,
+  "trips": 80742
+ },
+ {
+  "bucket": 50,
+  "trips": 76801
+ },
+ {
+  "bucket": 51,
+  "trips": 72780
+ },
+ {
+  "bucket": 52,
+  "trips": 68962
+ },
+ {
+  "bucket": 53,
+  "trips": 65114
+ },
+ {
+  "bucket": 54,
+  "trips": 61859
+ },
+ {
+  "bucket": 55,
+  "trips": 58509
+ },
+ {
+  "bucket": 56,
+  "trips": 56010
+ },
+ {
+  "bucket": 57,
+  "trips": 53010
+ },
+ {
+  "bucket": 58,
+  "trips": 49916
+ },
+ {
+  "bucket": 59,
+  "trips": 47488
+ },
+ {
+  "bucket": 60,
+  "trips": 44772
+ },
+ {
+  "bucket": 61,
+  "trips": 42406
+ },
+ {
+  "bucket": 62,
+  "trips": 39831
+ },
+ {
+  "bucket": 63,
+  "trips": 37668
+ },
+ {
+  "bucket": 64,
+  "trips": 36191
+ },
+ {
+  "bucket": 65,
+  "trips": 33543
+ },
+ {
+  "bucket": 66,
+  "trips": 32065
+ },
+ {
+  "bucket": 67,
+  "trips": 30571
+ },
+ {
+  "bucket": 68,
+  "trips": 28334
+ },
+ {
+  "bucket": 69,
+  "trips": 26602
+ },
+ {
+  "bucket": 70,
+  "trips": 25328
+ },
+ {
+  "bucket": 71,
+  "trips": 23548
+ },
+ {
+  "bucket": 72,
+  "trips": 22025
+ },
+ {
+  "bucket": 73,
+  "trips": 20863
+ },
+ {
+  "bucket": 74,
+  "trips": 19561
+ },
+ {
+  "bucket": 75,
+  "trips": 18670
+ },
+ {
+  "bucket": 76,
+  "trips": 17458
+ },
+ {
+  "bucket": 77,
+  "trips": 16247
+ },
+ {
+  "bucket": 78,
+  "trips": 15069
+ },
+ {
+  "bucket": 79,
+  "trips": 14187
+ },
+ {
+  "bucket": 80,
+  "trips": 13284
+ },
+ {
+  "bucket": 81,
+  "trips": 12423
+ },
+ {
+  "bucket": 82,
+  "trips": 11428
+ },
+ {
+  "bucket": 83,
+  "trips": 10951
+ },
+ {
+  "bucket": 84,
+  "trips": 9935
+ },
+ {
+  "bucket": 85,
+  "trips": 9355
+ },
+ {
+  "bucket": 86,
+  "trips": 8799
+ },
+ {
+  "bucket": 87,
+  "trips": 8201
+ },
+ {
+  "bucket": 88,
+  "trips": 7569
+ },
+ {
+  "bucket": 89,
+  "trips": 7138
+ },
+ {
+  "bucket": 90,
+  "trips": 6611
+ },
+ {
+  "bucket": 91,
+  "trips": 6055
+ },
+ {
+  "bucket": 92,
+  "trips": 5834
+ },
+ {
+  "bucket": 93,
+  "trips": 5303
+ },
+ {
+  "bucket": 94,
+  "trips": 4841
+ },
+ {
+  "bucket": 95,
+  "trips": 4651
+ },
+ {
+  "bucket": 96,
+  "trips": 4148
+ },
+ {
+  "bucket": 97,
+  "trips": 3936
+ },
+ {
+  "bucket": 98,
+  "trips": 3662
+ },
+ {
+  "bucket": 99,
+  "trips": 3430
+ },
+ {
+  "bucket": 100,
+  "trips": 3102
+ },
+ {
+  "bucket": 101,
+  "trips": 2948
+ },
+ {
+  "bucket": 102,
+  "trips": 2797
+ },
+ {
+  "bucket": 103,
+  "trips": 2493
+ },
+ {
+  "bucket": 104,
+  "trips": 2356
+ },
+ {
+  "bucket": 105,
+  "trips": 2223
+ },
+ {
+  "bucket": 106,
+  "trips": 2024
+ },
+ {
+  "bucket": 107,
+  "trips": 1995
+ },
+ {
+  "bucket": 108,
+  "trips": 1774
+ },
+ {
+  "bucket": 109,
+  "trips": 1751
+ },
+ {
+  "bucket": 110,
+  "trips": 1533
+ },
+ {
+  "bucket": 111,
+  "trips": 1496
+ },
+ {
+  "bucket": 112,
+  "trips": 1425
+ },
+ {
+  "bucket": 113,
+  "trips": 1289
+ },
+ {
+  "bucket": 114,
+  "trips": 1241
+ },
+ {
+  "bucket": 115,
+  "trips": 1163
+ },
+ {
+  "bucket": 116,
+  "trips": 1150
+ },
+ {
+  "bucket": 117,
+  "trips": 989
+ },
+ {
+  "bucket": 118,
+  "trips": 920
+ },
+ {
+  "bucket": 119,
+  "trips": 883
+ },
+ {
+  "bucket": 120,
+  "trips": 847
+ }
+]

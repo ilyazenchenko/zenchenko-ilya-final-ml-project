@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / env
+.env
+
+# Downloaded raw data
+data/
+
+# Local logs
+*.log
+
+# Spark caches
+spark-warehouse/
+metastore_db/
+derby.log
+.eventlog/
+
+# OS
+.DS_Store
+
+# Report binaries are tracked in report/ (small), presentations too

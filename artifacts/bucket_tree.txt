@@ -1,0 +1,29 @@
+s3:// (MinIO localhost:9000)
+├── lake/  (13 объектов, 568.9 МБ)
+│   ├── trips_orc/_SUCCESS
+│   ├── trips_orc/pu_year=2024/pu_month=1/part-00001-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc  (42.71 МБ)
+│   ├── trips_orc/pu_year=2024/pu_month=10/part-00004-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc  (52.68 МБ)
+│   ├── trips_orc/pu_year=2024/pu_month=11/part-00002-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc  (49.85 МБ)
+│   ├── trips_orc/pu_year=2024/pu_month=12/part-00004-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc  (51.09 МБ)
+│   ├── trips_orc/pu_year=2024/pu_month=2/part-00006-b2c45249-b2a4-439f-96bc-fe5d44bc41e6.c000.zstd.orc  (42.78 МБ)
+│   └── ... ещё 7 объектов
+├── models/  (38 объектов, 0.1 МБ)
+│   ├── gbt_duration_regressor/metadata/_SUCCESS
+│   ├── gbt_duration_regressor/metadata/part-00000  (0.00 МБ)
+│   ├── gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/data/_SUCCESS
+│   ├── gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/data/part-00000-01711adb-9c69-4501-91d3-5bafeae28840-c000.snappy.parquet  (0.00 МБ)
+│   ├── gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/metadata/_SUCCESS
+│   ├── gbt_duration_regressor/stages/0_StringIndexer_07b6a29af2fd/metadata/part-00000  (0.00 МБ)
+│   └── ... ещё 32 объектов
+├── raw/  (13 объектов, 693.0 МБ)
+│   ├── lookup/taxi_zone_lookup.csv  (0.01 МБ)
+│   ├── trips/yellow_tripdata_2024-01.parquet  (49.96 МБ)
+│   ├── trips/yellow_tripdata_2024-02.parquet  (50.35 МБ)
+│   ├── trips/yellow_tripdata_2024-03.parquet  (60.08 МБ)
+│   ├── trips/yellow_tripdata_2024-04.parquet  (59.13 МБ)
+│   ├── trips/yellow_tripdata_2024-05.parquet  (62.55 МБ)
+│   └── ... ещё 7 объектов
+├── reports/  (3 объектов, 0.0 МБ)
+│   ├── aggregates/aggregates.json  (0.02 МБ)
+│   ├── metrics/metrics_etl.json  (0.00 МБ)
+│   ├── metrics/metrics_train.json  (0.00 МБ)

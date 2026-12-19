@@ -1,0 +1,202 @@
+[
+ {
+  "PULocationID": 132,
+  "PU_Borough": "Queens",
+  "PU_Zone": "JFK Airport",
+  "trips": 1841184,
+  "avg_duration_min": 44.08,
+  "avg_fare": 64.45
+ },
+ {
+  "PULocationID": 237,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Upper East Side South",
+  "trips": 1781843,
+  "avg_duration_min": 12.04,
+  "avg_fare": 13.24
+ },
+ {
+  "PULocationID": 161,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Midtown Center",
+  "trips": 1750148,
+  "avg_duration_min": 15.56,
+  "avg_fare": 16.63
+ },
+ {
+  "PULocationID": 236,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Upper East Side North",
+  "trips": 1571778,
+  "avg_duration_min": 12.02,
+  "avg_fare": 13.37
+ },
+ {
+  "PULocationID": 162,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Midtown East",
+  "trips": 1319089,
+  "avg_duration_min": 14.94,
+  "avg_fare": 16.12
+ },
+ {
+  "PULocationID": 186,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Penn Station/Madison Sq West",
+  "trips": 1279984,
+  "avg_duration_min": 17.16,
+  "avg_fare": 17.37
+ },
+ {
+  "PULocationID": 230,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Times Sq/Theatre District",
+  "trips": 1257427,
+  "avg_duration_min": 17.37,
+  "avg_fare": 19.72
+ },
+ {
+  "PULocationID": 138,
+  "PU_Borough": "Queens",
+  "PU_Zone": "LaGuardia Airport",
+  "trips": 1248793,
+  "avg_duration_min": 31.67,
+  "avg_fare": 44.15
+ },
+ {
+  "PULocationID": 142,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Lincoln Square East",
+  "trips": 1193437,
+  "avg_duration_min": 12.92,
+  "avg_fare": 14.32
+ },
+ {
+  "PULocationID": 163,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Midtown North",
+  "trips": 1070514,
+  "avg_duration_min": 15.33,
+  "avg_fare": 16.7
+ },
+ {
+  "PULocationID": 170,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Murray Hill",
+  "trips": 1054024,
+  "avg_duration_min": 14.72,
+  "avg_fare": 16.03
+ },
+ {
+  "PULocationID": 239,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Upper West Side South",
+  "trips": 1003772,
+  "avg_duration_min": 12.34,
+  "avg_fare": 14.01
+ },
+ {
+  "PULocationID": 68,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "East Chelsea",
+  "trips": 988396,
+  "avg_duration_min": 17.06,
+  "avg_fare": 17.63
+ },
+ {
+  "PULocationID": 234,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Union Sq",
+  "trips": 978470,
+  "avg_duration_min": 14.06,
+  "avg_fare": 14.72
+ },
+ {
+  "PULocationID": 48,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Clinton East",
+  "trips": 923473,
+  "avg_duration_min": 14.0,
+  "avg_fare": 15.96
+ },
+ {
+  "PULocationID": 141,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Lenox Hill West",
+  "trips": 835372,
+  "avg_duration_min": 11.85,
+  "avg_fare": 13.24
+ },
+ {
+  "PULocationID": 164,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Midtown South",
+  "trips": 825276,
+  "avg_duration_min": 14.91,
+  "avg_fare": 16.42
+ },
+ {
+  "PULocationID": 249,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "West Village",
+  "trips": 809986,
+  "avg_duration_min": 13.97,
+  "avg_fare": 15.01
+ },
+ {
+  "PULocationID": 79,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "East Village",
+  "trips": 780228,
+  "avg_duration_min": 13.39,
+  "avg_fare": 15.04
+ },
+ {
+  "PULocationID": 107,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Gramercy",
+  "trips": 716432,
+  "avg_duration_min": 13.3,
+  "avg_fare": 14.58
+ },
+ {
+  "PULocationID": 140,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Lenox Hill East",
+  "trips": 711604,
+  "avg_duration_min": 13.69,
+  "avg_fare": 15.2
+ },
+ {
+  "PULocationID": 238,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Upper West Side North",
+  "trips": 686407,
+  "avg_duration_min": 12.1,
+  "avg_fare": 13.96
+ },
+ {
+  "PULocationID": 263,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Yorkville West",
+  "trips": 663346,
+  "avg_duration_min": 11.22,
+  "avg_fare": 13.33
+ },
+ {
+  "PULocationID": 229,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "Sutton Place/Turtle Bay North",
+  "trips": 647525,
+  "avg_duration_min": 13.36,
+  "avg_fare": 14.46
+ },
+ {
+  "PULocationID": 246,
+  "PU_Borough": "Manhattan",
+  "PU_Zone": "West Chelsea/Hudson Yards",
+  "trips": 619409,
+  "avg_duration_min": 15.8,
+  "avg_fare": 16.57
+ }
+]

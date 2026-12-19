@@ -1,0 +1,16 @@
+$ docker compose down -v
+Container nyc-taxi-minio  Stopping
+Container nyc-taxi-minio  Stopping
+Container nyc-taxi-minio  Stopped
+Container nyc-taxi-minio  Removing
+Container nyc-taxi-minio  Removed
+Volume 3-sem-final_minio_data  Removing
+Volume 3-sem-final_minio_data  Removed
+Network 3-sem-final_default  Removing
+Network 3-sem-final_default  Removed
+
+$ docker ps -a --filter name=nyc-taxi-minio
+NAMES     STATUS
+
+$ docker volume ls --filter name=minio
+(тома данных MinIO удалены)

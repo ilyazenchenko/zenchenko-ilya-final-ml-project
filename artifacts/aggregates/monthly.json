@@ -1,0 +1,110 @@
+[
+ {
+  "pu_month": 1,
+  "trips": 2728298,
+  "avg_duration_min": 14.97,
+  "avg_distance_mi": 3.29,
+  "avg_fare": 18.38,
+  "avg_total": 27.34,
+  "total_revenue_mln": 74.6
+ },
+ {
+  "pu_month": 2,
+  "trips": 2735937,
+  "avg_duration_min": 15.34,
+  "avg_distance_mi": 3.22,
+  "avg_fare": 18.31,
+  "avg_total": 27.31,
+  "total_revenue_mln": 74.72
+ },
+ {
+  "pu_month": 3,
+  "trips": 3070421,
+  "avg_duration_min": 16.11,
+  "avg_distance_mi": 3.38,
+  "avg_fare": 19.07,
+  "avg_total": 28.24,
+  "total_revenue_mln": 86.72
+ },
+ {
+  "pu_month": 4,
+  "trips": 3005000,
+  "avg_duration_min": 16.47,
+  "avg_distance_mi": 3.42,
+  "avg_fare": 19.4,
+  "avg_total": 28.67,
+  "total_revenue_mln": 86.14
+ },
+ {
+  "pu_month": 5,
+  "trips": 3213471,
+  "avg_duration_min": 17.5,
+  "avg_distance_mi": 3.45,
+  "avg_fare": 19.92,
+  "avg_total": 29.28,
+  "total_revenue_mln": 94.08
+ },
+ {
+  "pu_month": 6,
+  "trips": 3034342,
+  "avg_duration_min": 17.04,
+  "avg_distance_mi": 3.45,
+  "avg_fare": 19.72,
+  "avg_total": 28.98,
+  "total_revenue_mln": 87.95
+ },
+ {
+  "pu_month": 7,
+  "trips": 2691342,
+  "avg_duration_min": 16.75,
+  "avg_distance_mi": 3.64,
+  "avg_fare": 20.16,
+  "avg_total": 29.39,
+  "total_revenue_mln": 79.09
+ },
+ {
+  "pu_month": 8,
+  "trips": 2617295,
+  "avg_duration_min": 16.84,
+  "avg_distance_mi": 3.71,
+  "avg_fare": 20.33,
+  "avg_total": 29.56,
+  "total_revenue_mln": 77.36
+ },
+ {
+  "pu_month": 9,
+  "trips": 3037503,
+  "avg_duration_min": 18.26,
+  "avg_distance_mi": 3.57,
+  "avg_fare": 20.66,
+  "avg_total": 30.12,
+  "total_revenue_mln": 91.48
+ },
+ {
+  "pu_month": 10,
+  "trips": 3316653,
+  "avg_duration_min": 17.84,
+  "avg_distance_mi": 3.51,
+  "avg_fare": 20.36,
+  "avg_total": 29.83,
+  "total_revenue_mln": 98.93
+ },
+ {
+  "pu_month": 11,
+  "trips": 3159278,
+  "avg_duration_min": 17.25,
+  "avg_distance_mi": 3.33,
+  "avg_fare": 19.69,
+  "avg_total": 28.87,
+  "total_revenue_mln": 91.22
+ },
+ {
+  "pu_month": 12,
+  "trips": 3214632,
+  "avg_duration_min": 18.17,
+  "avg_distance_mi": 3.33,
+  "avg_fare": 20.15,
+  "avg_total": 29.47,
+  "total_revenue_mln": 94.73
+ }
+]

@@ -1,0 +1,36 @@
+{
+  "source": "NYC TLC Yellow Taxi Trip Records (Parquet)",
+  "data_year": 2024,
+  "raw": {
+    "files": 12,
+    "rows": 41169720,
+    "size_bytes": 693001713,
+    "size_mb": 693.0,
+    "bytes_per_row": 16.83,
+    "format": "Parquet (исходный)"
+  },
+  "silver": {
+    "rows": 35824172,
+    "size_mb": 568.9,
+    "bytes_per_row": 15.88,
+    "format": "ORC + Zstandard, партиционирование pu_year/pu_month",
+    "partitions": 12,
+    "files": 13
+  },
+  "transformation": "Parquet -> ORC (изменение типа файлов), очистка, партиционирование, сжатие Zstd",
+  "rows_filtered_out": 5345548,
+  "share_kept": 0.8702,
+  "cache_benchmark": {
+    "queries": 3,
+    "no_cache_total_sec": 7.12,
+    "cache_materialize_sec": 55.979,
+    "cache_queries_total_sec": 5.948,
+    "speedup_ratio": 1.2
+  },
+  "timings_sec": {
+    "read_raw_parquet": 0.078,
+    "transform_and_clean": 0.399,
+    "aggregates": 25.062,
+    "write_silver_orc_zstd_partitioned": 116.196
+  }
+}
