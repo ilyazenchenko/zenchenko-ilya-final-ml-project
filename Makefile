@@ -4,7 +4,7 @@ export
 PY := .venv/bin/python
 export PYTHONPATH := src
 
-.PHONY: setup env up down download etl train eda dashboard all report clean
+.PHONY: setup env up down download etl train eda dashboard all export clean
 
 setup:            ## Создать venv и установить зависимости
 	python3 -m venv .venv
@@ -20,7 +20,7 @@ up: env           ## Поднять MinIO (Docker) и создать бакет�
 down:             ## Остановить и удалить контейнеры MinIO
 	docker compose down
 
-download: env     ## Скачать 12 файлов NYC Yellow Taxi 2023 и загрузить в s3://raw
+download: env     ## Скачать 12 файлов NYC Yellow Taxi 2024 и загрузить в s3://raw
 	$(PY) src/download.py
 
 etl: env          ## PySpark ETL: Parquet -> ORC+Zstd, партиции, кеш, агрегаты
@@ -40,10 +40,6 @@ all: up download etl train eda   ## Полный пайплайн
 
 export: env       ## Экспортировать модель и листинг бакетов из MinIO в artifacts/
 	$(PY) src/export_artifacts.py
-
-report:           ## Сгенерировать отчёт Word и презентацию
-	$(PY) report/build_report.py
-	$(PY) report/build_presentation.py
 
 clean:            ## Удалить локальные артефакты и скачанные данные
 	rm -rf data artifacts report/figures/*.png

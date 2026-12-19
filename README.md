@@ -101,7 +101,7 @@ flowchart LR
 | Топ-признаки | trip_distance 64.4%, pickup_hour 13.7%, DOLocationID 5.8%, PU_Borough 3.4% |
 | Обучающая / тестовая выборка | 2,092,030 / 320,891 поездок |
 
-Артефакты: `artifacts/metrics_etl.json`, `artifacts/metrics_train.json`, `artifacts/aggregates/`, `artifacts/model_export/`, `report/report.docx`, `report/presentation_Zenchenko_Ilya.pptx`.
+Артефакты: `artifacts/metrics_etl.json`, `artifacts/metrics_train.json`, `artifacts/aggregates/`, `artifacts/model_export/`, `report/Отчет Зенченко ИВ.docx`, `report/presentation_Zenchenko_Ilya.pptx`.
 <!-- METRICS_TABLE_END -->
 
 ## 7. Воспроизведение
@@ -124,8 +124,8 @@ make all                    # up → download → etl → train → eda
 # 4. Дашборд
 make dashboard              # http://localhost:8501
 
-# 5. Отчёт Word
-make report                 # report/report.docx
+# 5. Экспорт артефактов модели из MinIO в artifacts/
+make export
 ```
 
 ## 8. Структура проекта
@@ -146,15 +146,15 @@ make report                 # report/report.docx
 │   ├── train.py               # Spark ML Pipeline: GBT + baseline, метрики
 │   ├── eda.py                 # графики для отчёта/дашборда
 │   ├── dag.py                 # схема архитектуры и DAG
+│   ├── export_artifacts.py    # экспорт модели и листинга бакетов из MinIO
+│   ├── evaluate_saved_model.py# оценка сохранённой модели, сбор метрик
 │   └── dashboard.py           # Streamlit-дашборд
-├── artifacts/                 # метрики, агрегаты, примеры предсказаний (генерируется)
+├── artifacts/                 # метрики, агрегаты, примеры предсказаний, модель
 ├── data/                      # скачанные сырые данные (генерируется, в .gitignore)
-├── report/
-│   ├── build_report.py        # генератор отчёта Word
-│   ├── report.docx            # итоговый отчёт
-│   ├── presentation.pptx      # презентация 5–7 слайдов
-│   └── figures/               # графики PNG
-└── presentation/              # (если используется отдельная папка)
+└── report/
+    ├── Отчет Зенченко ИВ.docx # итоговый отчёт Word
+    ├── presentation_Zenchenko_Ilya.pptx  # презентация 5–7 слайдов
+    └── figures/               # графики PNG
 ```
 
 ## 9. Ограничения и соответствие ТЗ
